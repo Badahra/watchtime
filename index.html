@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeTime - Montres de Luxe Exclusives</title>
+    <meta name="description" content="Découvrez notre collection exclusive de montres de luxe. Qualité artisanale, design intemporel et excellence suisse.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>LuxeTime</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#collection" class="nav-link">Collection</a></li>
+                <li><a href="#personnalisation" class="nav-link">Personnalisation</a></li>
+                <li><a href="#a-propos" class="nav-link">À Propos</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Héro -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">L'Excellence du Temps</h1>
+            <p class="hero-subtitle">Découvrez notre collection exclusive de montres de luxe, où l'artisanat suisse rencontre l'élégance intemporelle</p>
+            <div class="hero-buttons">
+                <a href="#collection" class="btn btn-primary">Découvrir la Collection</a>
+                <a href="#personnalisation" class="btn btn-secondary">Personnaliser</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="watch-showcase">
+                <div class="watch-float">
+                    <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Montre de luxe">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Collection -->
+    <section id="collection" class="collection">
+        <div class="container">
+            <div class="section-header">
+                <h2>Notre Collection</h2>
+                <p>Des pièces uniques qui racontent votre histoire</p>
+            </div>
+            <div class="watches-grid">
+                <div class="watch-card">
+                    <div class="watch-image">
+                        <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chronographe Classique">
+                    </div>
+                    <div class="watch-info">
+                        <h3>Chronographe Classique</h3>
+                        <p>Élégance intemporelle avec mouvement automatique</p>
+                        <div class="watch-price">€2,850</div>
+                        <button class="btn btn-outline">Voir Détails</button>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-image">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Sport Élégant">
+                    </div>
+                    <div class="watch-info">
+                        <h3>Sport Élégant</h3>
+                        <p>Performance et style pour les aventuriers modernes</p>
+                        <div class="watch-price">€3,200</div>
+                        <button class="btn btn-outline">Voir Détails</button>
+                    </div>
+                </div>
+                <div class="watch-card">
+                    <div class="watch-image">
+                        <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Minimaliste Premium">
+                    </div>
+                    <div class="watch-info">
+                        <h3>Minimaliste Premium</h3>
+                        <p>Simplicité raffinée pour les connaisseurs</p>
+                        <div class="watch-price">€1,950</div>
+                        <button class="btn btn-outline">Voir Détails</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Personnalisation -->
+    <section id="personnalisation" class="customization">
+        <div class="container">
+            <div class="section-header">
+                <h2>Personnalisez Votre Montre</h2>
+                <p>Créez une pièce unique qui vous ressemble</p>
+            </div>
+            <div class="customization-container">
+                <div class="customization-preview">
+                    <div class="watch-preview">
+                        <img id="preview-image" src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Aperçu personnalisé">
+                    </div>
+                </div>
+                <div class="customization-options">
+                    <div class="option-group">
+                        <h3>Modèle</h3>
+                        <div class="option-buttons">
+                            <button class="option-btn active" data-model="classic">Classique</button>
+                            <button class="option-btn" data-model="sport">Sport</button>
+                            <button class="option-btn" data-model="minimalist">Minimaliste</button>
+                        </div>
+                    </div>
+                    <div class="option-group">
+                        <h3>Couleur du Cadran</h3>
+                        <div class="color-options">
+                            <button class="color-btn active" data-color="black" style="background-color: #1a1a1a;"></button>
+                            <button class="color-btn" data-color="white" style="background-color: #f5f5f5;"></button>
+                            <button class="color-btn" data-color="blue" style="background-color: #1e3a8a;"></button>
+                            <button class="color-btn" data-color="green" style="background-color: #065f46;"></button>
+                        </div>
+                    </div>
+                    <div class="option-group">
+                        <h3>Type de Bracelet</h3>
+                        <div class="option-buttons">
+                            <button class="option-btn active" data-bracelet="leather">Cuir</button>
+                            <button class="option-btn" data-bracelet="steel">Acier</button>
+                            <button class="option-btn" data-bracelet="rubber">Caoutchouc</button>
+                        </div>
+                    </div>
+                    <div class="customization-summary">
+                        <h3>Votre Sélection</h3>
+                        <p id="selection-summary">Modèle Classique - Cadran Noir - Bracelet Cuir</p>
+                        <div class="price-display">
+                            <span class="price">€2,850</span>
+                        </div>
+                        <button class="btn btn-primary">Commander Maintenant</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À Propos -->
+    <section id="a-propos" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Notre Histoire</h2>
+                    <p>Depuis 1985, LuxeTime perpétue l'excellence de l'horlogerie suisse en créant des montres d'exception. Notre atelier, situé au cœur des Alpes suisses, combine savoir-faire traditionnel et innovation moderne.</p>
+                    <p>Chaque montre LuxeTime est assemblée à la main par nos maîtres horlogers, garantissant une qualité irréprochable et une précision exceptionnelle. Nous sélectionnons uniquement les meilleurs matériaux et mouvements pour créer des pièces qui traversent le temps.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>38</h3>
+                            <p>Années d'Excellence</p>
+                        </div>
+                        <div class="stat">
+                            <h3>15,000+</h3>
+                            <p>Montres Créées</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100%</h3>
+                            <p>Fait Main</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Atelier LuxeTime">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Témoignages -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Témoignages Clients</h2>
+                <p>Ce que disent nos clients satisfaits</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Ma montre LuxeTime est un véritable chef-d'œuvre. La qualité est exceptionnelle et le service client impeccable."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Pierre Dubois">
+                        <div>
+                            <h4>Pierre Dubois</h4>
+                            <span>Directeur Commercial</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"J'ai offert une LuxeTime à mon mari pour nos 20 ans de mariage. Il en est ravi et la porte tous les jours."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Marie Laurent">
+                        <div>
+                            <h4>Marie Laurent</h4>
+                            <span>Architecte</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"La personnalisation de ma montre a été une expérience incroyable. Le résultat dépasse toutes mes attentes."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Thomas Moreau">
+                        <div>
+                            <h4>Thomas Moreau</h4>
+                            <span>Entrepreneur</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Contactez-Nous</h2>
+                    <p>Notre équipe d'experts est là pour vous accompagner dans votre choix.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Adresse</h4>
+                                <p>123 Rue de la Paix<br>75001 Paris, France</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <p>+33 1 42 86 95 00</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>contact@luxetime.fr</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Votre email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Votre téléphone">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Votre message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer le Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Restez Informé</h2>
+                <p>Recevez en avant-première nos nouvelles collections et offres exclusives</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Votre adresse email" required>
+                    <button type="submit" class="btn btn-primary">S'abonner</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>LuxeTime</h3>
+                    <p>L'excellence de l'horlogerie suisse depuis 1985.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#collection">Collection</a></li>
+                        <li><a href="#personnalisation">Personnalisation</a></li>
+                        <li><a href="#a-propos">À Propos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Livraison</a></li>
+                        <li><a href="#">Garantie</a></li>
+                        <li><a href="#">Entretien</a></li>
+                        <li><a href="#">Réparation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="#">Conditions Générales</a></li>
+                        <li><a href="#">Politique de Confidentialité</a></li>
+                        <li><a href="#">Mentions Légales</a></li>
+                        <li><a href="#">CGV</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LuxeTime. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
